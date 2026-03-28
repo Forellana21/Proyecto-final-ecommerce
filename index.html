@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tienda Full</title>
+
+<link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+
+  <h1 class="logo">
+    <img src="./img/logo.png" alt="Logo" height="50">
+  </h1>
+
+  <nav class="menu">
+    <a href="#">Inicio</a>
+    <a href="#">Pedir</a>
+    <a href="#">Zona Delivery</a>
+    <a href="#">Contacto</a>
+  </nav>
+
+  <div class="right-section">
+    <div class="cart-icon" id="open-cart">
+      🛒
+      <span id="cart-total">S/ 0.00</span>
+    </div>
+    <div class="user-section">
+      <span class="call">Llámanos</span>
+      <span class="login">Hola, iniciar sesión</span>
+    </div>
+  </div>
+
+</header>
+
+<!-- BANNER -->
+<section class="banner">
+  <div class="banner-content">
+    <h2 class="pedido">¡Haz tu pedido aquí!</h2>
+  </div>
+</section>
+
+<!-- PRODUCTOS -->
+<section class="products-section">
+  <h2 class="subtitle">Pack Cinnabon</h2>
+  <div class="products" id="products"></div>
+</section>
+
+<section class="products-section">
+  <h2 class="subtitle">Cinnabon Personal</h2>
+  <div class="products" id="products-cinnabon"></div>
+</section>
+
+<section class="products-section">
+  <h2 class="subtitle">Chillatas</h2>
+  <div class="products" id="products-chillatas"></div>
+</section>
+
+<!-- MODAL -->
+<div class="modal" id="modal">
+  <div class="modal-content">
+    
+    <img id="modal-img">
+    <h3 id="modal-title"></h3>
+    <p id="modal-price"></p>
+    
+  </div>
+</div>
+
+<!-- CARRITO -->
+<div class="cart-panel" id="cart-panel">
+
+  <!-- BOTÓN CERRAR -->
+  <span class="close-x" id="close-cart">✕</span>
+
+  <h2>Tu Carrito (<span id="cart-count">0</span>)</h2>
+
+  <div class="location-box">
+    📍 ¿Dónde quieres pedir?
+  </div>
+
+  <div class="divider"></div>
+
+  <div id="cart-items"></div>
+
+  <div id="total"></div>
+
+  <button class="btn-comprar">
+    Ir a comprar
+  </button>
+
+</div>
+
+<!-- TIENDAS + MAPA -->
+<section class="branches">
+  <h2 class="subtitle">Nuestras Tiendas</h2>
+
+  <div class="branches-container">
+
+    <!-- CARD 1 -->
+    <div class="branch-card">
+      <h3>Jockey Plaza</h3>
+      <p>Lima, Perú</p>
+
+      <div class="map-card">
+        <iframe src="https://www.google.com/maps?q=Jockey Plaza Lima&output=embed"></iframe>
+      </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="branch-card">
+      <h3>Mall del Sur</h3>
+      <p>Lima, Perú</p>
+
+      <div class="map-card">
+        <iframe src="https://www.google.com/maps?q=Mall del Sur Lima&output=embed"></iframe>
+      </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="branch-card">
+      <h3>Plaza Norte</h3>
+      <p>Lima, Perú</p>
+
+      <div class="map-card">
+        <iframe src="https://www.google.com/maps?q=Plaza Norte Lima&output=embed"></iframe>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
